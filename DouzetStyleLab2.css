@@ -1,0 +1,85 @@
+/* Webpage Styling */
+body{
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  margin: 40px;
+}
+
+h1{
+  color: #4a3f97;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+p{line-height: 1.6;}
+
+/* Table Styling */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 0.95em;
+  box-shadow: 0 0 10px rgba(160, 160, 200, 0.2);
+}
+
+caption{
+  caption-side: top;
+  font-weight: bold;
+  color: #4a3f97;
+  padding: 8px;
+  font-size: 1.1em;
+}
+
+thead th {
+  background-color: #8c88d9;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #d2d2f5;
+}
+
+td, th {
+  border: 1px solid #d2d2f5;
+  text-align: center;
+  vertical-align: middle;
+  padding: 10px;
+}
+
+/* Images Styling */
+td img {
+  display: block;
+  margin: 5px auto;
+  width: 90%;
+  height: auto;
+  max-height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+
+.time {
+  background-color: #e5e4fa;
+  font-weight: bold;
+  color: #4a3f97;
+}
+
+/* Links and other */
+a:link {
+  color: #5c53c4;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #7b6bd9;
+}
+
+a:hover {
+  color: #3f378d;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #2a1e7b;
+}
